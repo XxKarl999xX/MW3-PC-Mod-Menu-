@@ -1,0 +1,30 @@
+Primary Weapon Inventory Ammo
+iw5sp.exe+F820A0
+
+Secondary Weapon Clip Ammo
+iw5sp.exe+F8213C
+
+Secondary Weapon Inventory Ammo
+iw5sp.exe+F820B8
+
+Player Shield Health
+iw5sp.exe+172E5C0
+
+Player Health (Max is 100, never go above or crash)
+iw5sp.exe+D97C28
+
+Money
+iw5sp.exe+1668880
+iw5sp.exe+1667F00
+
+Grenade Amount (4 = Normal Max)
+iw5sp.exe+F82124
+
+
+NEW:
+
+Claymore Amount (No Actual Limit, set to 1337)
+iw5sp.exe+F82148
+
+Stun Amount (4 = Normal Max)
+iw5sp.exe+F82130
